@@ -1,4 +1,5 @@
 # aviator-backend
+server.js
 const express = require('express');
 const puppeteer = require('puppeteer');
 const cors = require('cors');
@@ -53,4 +54,18 @@ app.get('/dados', (req, res) => {
   res.json(historico);
 });
 
+
+{
+  "name": "aviator-backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "puppeteer": "^21.0.0"
+  }
+}
 app.listen(3000, () => console.log("Servidor rodando"));
